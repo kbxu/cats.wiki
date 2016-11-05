@@ -1,5 +1,5 @@
 #Computer Aided Tumor Segmentation (CATS)
-
+![octocat](https://github.com/kbxu/cats/blob/master/CATS.png)
 ##CATS applied GRF to segment tumor in T1/T2 image data. Users would need to  
 1. Input a data file by pressing 'i';  
 2. Scroll wheel to select a transverse slice where tumor lies.  
