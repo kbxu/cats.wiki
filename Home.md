@@ -24,3 +24,5 @@ r: run semi-supervised learning to segment tumor on the current slice;
 m: show/hide masks;  
 o: output to a mask file;  
 Hint: select checkboxes to change view along with the main image
+
+If the checkbox of a subplot is checked, the image will change with wheel scrolling. To make scroll more smooth, choose only the wanted plots.
